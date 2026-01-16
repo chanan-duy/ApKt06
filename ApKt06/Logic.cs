@@ -8,7 +8,7 @@ public static class Logic
 	public static void RunLogic()
 	{
 		Console.WriteLine("Generating strings...");
-		var strings = GenerateNumberAndJustStrings(100_000);
+		var strings = GenerateNumberAndJustStrings(10_000);
 
 		ConcurrentBag<int> outputNumbers = [];
 
